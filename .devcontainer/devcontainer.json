@@ -1,0 +1,26 @@
+{
+  "name": "webdemo",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:1-20-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "forwardPorts": [5173, 4173],
+  "portsAttributes": {
+    "5173": { "label": "Vite dev", "onAutoForward": "openPreview" },
+    "4173": { "label": "Vite preview", "onAutoForward": "silent" }
+  },
+  // Install deps, the Playwright browser, and the Claude Code CLI so either
+  // Claude Code or GitHub Copilot can drive development out of the box.
+  "postCreateCommand": "make install && npm install -g @anthropic-ai/claude-code",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "anthropic.claude-code",
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  }
+}

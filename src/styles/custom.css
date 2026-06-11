@@ -1,0 +1,17 @@
+/* Custom styling layered on top of pico.css (the default theme).
+ * Override pico's CSS variables here, or follow the "Styling overrides"
+ * section of requirements/requirements.md to retheme per fork. */
+
+:root {
+  --pico-primary: #2563eb;
+  --pico-primary-hover: #1d4ed8;
+}
+
+main.container {
+  max-width: 48rem;
+  padding-block: 2rem;
+}
+
+article footer.grid {
+  margin-top: 1.5rem;
+}
